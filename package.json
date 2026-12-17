@@ -32,7 +32,6 @@
     "weekstart": "^1.0.0"
   },
   "resolutions": {
-    "node-forge": "1.4.0",
     "uuid": "^11.1.1",
     "webpack-dev-server": "^5.2.6",
     "websocket-driver": "^0.8.3"
